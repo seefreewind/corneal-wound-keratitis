@@ -51,4 +51,4 @@ The R script verifies the reconstructed wound score, coefficients and adjusted p
 
 ## Citation and licensing
 
-Cite the archived release used in your analysis. Creator metadata is supplied in CITATION.cff and .zenodo.json. The MIT licence covers the authors' software only.
+Cite [version 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.25563375) for this analysis. The [all-versions DOI](https://doi.org/10.5281/zenodo.25563374) follows subsequent releases. Creator metadata is supplied in CITATION.cff and .zenodo.json. The MIT licence covers the authors' software only.
