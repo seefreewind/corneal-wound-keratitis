@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of this software."
+title: "Analysis code for conserved epithelial wound responses and host gene expression in microbial keratitis across mammals"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/seefreewind/corneal-wound-keratitis"
+authors:
+  - family-names: Lin
+    given-names: Da
+  - family-names: Zha
+    given-names: Yi
+  - family-names: Wu
+    given-names: Shuting
+  - family-names: Li
+    given-names: Yimeng
+  - family-names: Zhang
+    given-names: Yu
+    orcid: "https://orcid.org/0000-0001-8579-3692"

@@ -1,0 +1,17 @@
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+scikit-learn==1.10.0
+requests==2.34.2
+anndata==0.14.0
+scanpy==1.13.1
+pytest==9.2.0
+igraph==1.0.0
+leidenalg==0.12.0
+scikit-image==0.26.0
+h5py==3.16.0
+statsmodels==0.15.0
+numba==0.68.1
+umap-learn==0.6.1
+pynndescent==0.8.1

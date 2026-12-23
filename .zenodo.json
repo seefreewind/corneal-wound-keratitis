@@ -1,0 +1,36 @@
+{
+  "title": "Analysis code for conserved epithelial wound responses and host gene expression in microbial keratitis across mammals",
+  "version": "1.0.0",
+  "license": "mit",
+  "keywords": [
+    "cornea",
+    "keratitis",
+    "wound healing",
+    "comparative transcriptomics",
+    "mucosal immunity"
+  ],
+  "description": "Python and R source for a secondary analysis of public corneal expression studies. Includes ortholog mapping, epithelial reference construction, human and animal comparisons, conditional modelling, bootstrap stability checks and figure generation. This software record contains code only. Study data and third-party reference resources are excluded.",
+  "creators": [
+    {
+      "name": "Lin, Da",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children’s Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zha, Yi",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children’s Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Wu, Shuting",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Li, Yimeng",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children’s Hospital of Wenzhou Medical University",
+      "orcid": "0000-0001-8579-3692"
+    }
+  ]
+}
